@@ -40,3 +40,9 @@ Style chosen by Katrine:
 | D | Spotlight infographic, drawn after Katrine's reference: "in our minds", one person in the light | 33.3–34.7 | own drawing (SVG) |
 | E | Same infographic, "in reality": the light switches on over each person in turn | 36.9–39.2 | own drawing (SVG) |
 | F | Warm light leak | 19.6 (brain gossip) and 43.5 (freedom) | `organic-light-leak-overlay` |
+
+## Edit v4 (current)
+- Voice: take 2, recorded with eleven_v3 at stability 0.0 ("Creative") with audio tags [laughs softly], [chuckles], [excited] and [sighs happily]. It was then converted to Katrine's voice with speech-to-speech at stability 0.3. Pauses longer than 0.35 s are shortened to 0.28 s, and the track is sped up by 5%. Length is 47.2 s.
+- Shot 1 is now IMG_7289: only the face with the "oh", 0–1.6 s of the source, slowed down to fill 4.7 s.
+- Animations removed (A, B, C and F). Kept: the spotlight pictures D and E, plus full subtitles that appear one phrase at a time.
+- Static lace frame on the sides only, thinner (115 px).
