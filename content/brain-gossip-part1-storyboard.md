@@ -24,3 +24,19 @@ Voiceover: `brain_gossip_part1_voice_v2.mp3` (45.2 s, Katrine clone, v3 + voice 
 
 Rejected by Katrine in v1: IMG_7775, IMG_0325, IMG_5219, IMG_0070, IMG_6093, IMG_9581.
 Rejected in v2: IMG_6324 (slot 5), IMG_9696 (slot 11).
+
+## Edit v3: style and animation (draft for Katrine's approval)
+
+Style chosen by Katrine:
+- Instrument Serif in white with a soft shadow, accent words in italic.
+- A static frame of her white lace, on the sides only and thinner (no top or bottom).
+- Full subtitles for the whole voiceover, not just key phrases.
+
+| # | Animation | Where | Source (HyperFrames registry) |
+|---|---|---|---|
+| A | Subtitles word by word: each word fades in from a soft blur with a slight rise; accent words are italic and 1.3x larger; each phrase blurs out | the whole video, position switching top / bottom with the shot | `soft-blur-in` + `caption-editorial-emphasis` |
+| B | Slow camera move: zoom in on odd shots, zoom out on even ones (7%) | every shot | `yt-camera-move` |
+| C | Blur transition between shots (0.3 s) | only at the 3 section breaks: 19.7 (brain gossip), 32.2 (spotlight), 41.5 (finale) | `transitions-blur` (xfade hblur) |
+| D | Spotlight infographic, drawn after Katrine's reference: "in our minds", one person in the light | 33.3–34.7 | own drawing (SVG) |
+| E | Same infographic, "in reality": the light switches on over each person in turn | 36.9–39.2 | own drawing (SVG) |
+| F | Warm light leak | 19.6 (brain gossip) and 43.5 (freedom) | `organic-light-leak-overlay` |
