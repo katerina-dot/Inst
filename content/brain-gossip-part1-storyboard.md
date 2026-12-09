@@ -1,4 +1,4 @@
-# Brain Gossip, Part 1: "Nobody's watching as much as you think" — storyboard v3
+# Brain Gossip, Part 1: "Nobody's watching as much as you think" — storyboard v4 (approved shots)
 
 Voiceover: `brain_gossip_part1_voice_v2.mp3` (45.2 s, Katrine clone, v3 + voice changer, last question cut, +10%).
 
@@ -8,7 +8,7 @@ Voiceover: `brain_gossip_part1_voice_v2.mp3` (45.2 s, Katrine clone, v3 + voice 
 | 2 | 3.0–4.2 | Most of them didn't. | IMG_9663 | promenade, people walk past, nobody looks | |
 | 3 | 4.2–7.3 | There's an experiment from Cornell I think about all the time. | IMG_0446 | at the table in glasses, thinking | |
 | 4 | 7.3–11.1 | Students had to walk into a room wearing a really embarrassing T-shirt. | IMG_6678 | walking in a striped T-shirt, looks back | |
-| 5 | 11.1–14.1 | Afterwards, they guessed about half the room had noticed. | IMG_6678 (continues) | same walk, she turns to camera | 50% |
+| 5 | 11.1–14.1 | Afterwards, they guessed about half the room had noticed. | IMG_6548 | sitting on a stone wall reading, in her own world | 50% |
 | 6 | 14.1–16.8 | In reality, it was less than a quarter. | IMG_9625 | calm sea, sailboats: tiny, far | < 25% |
 | 7 | 16.8–19.7 | So why are we so sure everyone's looking? | IMG_9623 | pensive in the car | |
 | 8 | 19.7–21.9 | Okay, brain gossip time. | IMG_9967 | playful turn to camera | BRAIN GOSSIP |
