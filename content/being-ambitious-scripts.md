@@ -1,120 +1,97 @@
-# Being ambitious is sexy: scripts, draft 1
+# Being ambitious is sexy: scripts, draft 2
 
-## Structure of one episode (about 40–45 s)
+Hooks chosen by Katrine: 1c, 2b, 3c, 4c, 5b. The facts were checked against the original studies and their summaries.
 
-| Time | What happens |
-|---|---|
-| 0–3 s | Hook: an order or a fact with a number, said straight to the viewer |
-| 3–8 s | A moment she recognises from her own life ("He asks what you do...") |
-| 8–20 s | The study in two or three short sentences: who, what they did |
-| — | The series' signature line: **"Okay, here's the sexy part."** (in place of "brain gossip time") |
-| 20–35 s | The twist: what they found, and why it's good news |
-| — | Your one line about your own life (only if it's true) |
-| Final | A punchy line that echoes the hook. No question to the audience, no "comment below" |
-
-Each one was checked against the skills: hooks scored with hookscore (ig-reel), length with beats.py at 175 wpm, and the text with the ig-human detector.
-
-## Part 1 — Women hide ambition when men are watching
-
-**Hook:** Women asked for $18,000 less when men could see.  ·  on screen: $18K LESS WHEN MEN WATCH  ·  hookscore 79 STRONG
+## Part 1 — $18,000 (hook 1c)
 
 ```
-Women asked for $18,000 less when men could see.
-He asks what you do, and you go, oh, it's just a little project. Yeah. Me too.
-Economists from Harvard and Chicago tested this on MBA students.
-Everyone filled in a career form. Dream salary, hours, travel.
-Some thought it was private, and some were told their classmates would see it.
-The single women who thought the guys would see? They shrank everything.
+Eighteen thousand dollars. That's what single women cut from their dream salary when men were watching.
+Not because they wanted less. Because they wanted to be liked.
+Economists from Harvard and Chicago ran this with MBA students.
+Everyone filled in a career form. Salary, hours, travel.
+Some thought it was private. Some thought the whole class would see it.
+The single women who thought the guys would see? A hundred and thirty-one thousand became a hundred and thirteen.
+Married women barely moved. Neither did the men.
 Okay, here's the sexy part.
-In private, they wrote the same numbers as everyone else.
-So the ambition was there the whole time. They just hid it.
-{{your line: when you made your plans sound smaller}}
-Well, I'm done hiding it. Being ambitious is sexy.
-And if he needs you smaller? He can see himself out.
+In private, those single women wanted just as much as everyone else.
+The ambition was there the whole time. It just went quiet when he walked in.
+{{your line}}
+Not anymore. Being ambitious is sexy. And if he can't handle one thirty-one, he can't afford you.
 ```
 
-Source (for you, not for the reel): Bursztyn, Fujiwara & Pallais, "Acting Wife", American Economic Review, 2017
+Source: Bursztyn, Fujiwara & Pallais, "Acting Wife", AER 2017 (NBER w23043): $131,000 → $113,000
 
-## Part 2 — Jealousy is a map
-
-**Hook:** Stop feeling guilty about being jealous. Use it.  ·  on screen: STOP FEELING GUILTY. USE IT.  ·  hookscore 80 STRONG
+## Part 2 — Jealousy (hook 2b)
 
 ```
-Stop feeling guilty about being jealous. Use it.
-That little sting when a friend posts the thing you wanted. The job, the flat in Paris.
-We're told to hide it and be happy for them.
-Researchers at Tilburg University tested what envy actually does to you.
-Some students were made a bit envious of a top student. Others just admired her.
-Then everyone took the same test.
+Jealous people end up more successful. Psychologists tested it.
+Yes, even that ugly sting when your friend posts the job you wanted.
+A team at Tilburg University compared two feelings. Admiring someone, and envying them.
+The students who felt envy said they'd study harder next semester.
+And on a tricky puzzle, they kept going longer and solved more.
+Admiration felt nice. And changed nothing.
 Okay, here's the sexy part.
-The envious ones worked longer and scored better.
-The admirers? Nothing.
-Admiring feels nice. Envy makes you move.
-{{your line: who you were jealous of, and what it showed you}}
-So next time it stings, don't scroll past. Write down what exactly you wanted.
-That sting is a map. Use it.
+Not the kind of envy where you want her to fail. The kind where you want it too.
+And it worked best when people believed they could actually get there.
+So it's not proof you're a bad friend. It's your brain saying, that could be mine.
+{{your line}}
+Jealous? Good. Write down exactly what you wanted, and go get it.
 ```
 
-Source (for you, not for the reel): van de Ven, Zeelenberg & Pieters, "Why envy outperforms admiration", Personality and Social Psychology Bulletin, 2011
+Source: van de Ven, Zeelenberg & Pieters, "Why envy outperforms admiration", PSPB 2011 (benign envy; works when success is attainable)
 
-## Part 3 — Tell one person, not everyone
-
-**Hook:** Stop telling everyone your goals. Tell one person.  ·  on screen: TELL ONE PERSON  ·  hookscore 87 STRONG
+## Part 3 — "So proud of you" (hook 3c)
 
 ```
-Stop telling everyone your goals. Tell one person.
-You announce a big plan, everyone goes oh my God, amazing, and then three weeks later, nothing.
-There's a 2009 study from NYU on that. Law students who told someone their goal worked on it less.
-Saying it out loud felt like doing it. Your brain just ticks the box.
+All those "so proud of you" comments are why you quit.
+You post the goal. Forty hearts. Your aunt writes, go girl. You feel amazing. And then, nothing.
+Psychologists at NYU tested this in 2009.
+People had goals about who they wanted to become. A lawyer, say.
+When someone noticed the goal and acknowledged it, they worked on it less.
+The applause felt like they'd already arrived.
 Okay, here's the sexy part.
-In 2020, a team at Ohio State found the exception.
-Share the goal with someone you look up to. Someone a step ahead of you.
-People who did that committed harder and actually did better.
-{{your line: who your one person is}}
-So not the group chat. Not a countdown on your story.
-One person you'd hate to disappoint. Tell them. Then go.
+Ten years later, a team at Ohio State found the exception.
+Tell your goal to someone you look up to. Someone a level above you.
+Those people committed harder and did better. Telling someone at your level? Same as telling no one.
+{{your line}}
+So skip the announcement post. Tell one person you'd hate to disappoint.
+And save the "so proud of you" for when it's done.
 ```
 
-Source (for you, not for the reel): Gollwitzer et al., "When intentions go public", Psychological Science, 2009; Klein et al., Journal of Applied Psychology, 2020
+Source: Gollwitzer et al., "When intentions go public", Psychological Science 2009; Klein et al., "When goals are known", J Applied Psych 2020 (Ohio State)
 
-## Part 4 — You're not too much
-
-**Hook:** You're not too much. The room is just small.  ·  on screen: NOT TOO MUCH. SMALL ROOM.  ·  hookscore 78 STRONG
+## Part 4 — Too successful to like (hook 4c)
 
 ```
-You're not too much. The room is just small.
-Ever been told you're a bit intense? Too ambitious? Maybe tone it down, babe?
-In 2004, psychologists at NYU tested exactly this.
-People read about a manager in a job usually done by men. Same profile, same results.
-Sometimes the manager was called Andrea. Sometimes James.
-When Andrea was clearly successful, they liked her less. Cold. Pushy.
-James? Same success, and nobody said that.
+The more successful she got, the less they liked her.
+And it wasn't anything she did. It was the success itself.
+Psychologists at NYU tested this in 2004. People rated a manager in a job usually done by men.
+Same file. Only the gender changed.
+When she was clearly successful, they liked her less. Called her selfish. Manipulative. Untrustworthy.
+Same success for him. And he was the likable one.
 Okay, here's the sexy part.
-That reaction says nothing about you. It's about what they expected you to be.
-And she was still the best one at the job.
-{{your line: when someone told you to be a bit less}}
-You can be liked by everyone, or you can do the big thing.
-The right room loves too much.
+It only happened in a so-called man's field.
+So it's not about her. It's about what people expect a woman to be.
+{{your line: when someone called you "a bit much"}}
+So if you keep hearing you're too much lately, check your results.
+You might just be winning. And the right room never asks you to be less.
 ```
 
-Source (for you, not for the reel): Heilman, Wallen, Fuchs & Tamkins, "Penalties for success", Journal of Applied Psychology, 2004
+Source: Heilman, Wallen, Fuchs & Tamkins, "Penalties for success", J Applied Psych 2004 (242 participants; only in male gender-typed jobs)
 
-## Part 5 — Ambitious and happy
-
-**Hook:** Stop choosing between ambitious and happy.  ·  on screen: AMBITIOUS *AND* HAPPY  ·  hookscore 86 STRONG
+## Part 5 — The cat is optional (hook 5b)
 
 ```
-Stop choosing between ambitious and happy.
-There's this myth. Ambitious woman, big title, cold apartment, sad dinner for one.
-A Stanford study started following 1,500 kids in the 1920s, and researchers kept checking on them for about seventy years.
-In 2012, two professors looked at who was ambitious early, and what happened next.
+Ambitious women end up alone with a cat and a corner office. Seventy years of data say otherwise.
+In the 1920s, Stanford started following a group of gifted kids, and kept checking on them all the way into old age.
+In 2012, two professors went back to that data with one question. What happened to the ambitious ones?
 Okay, here's the sexy part.
-The ambitious ones got further. More education, better jobs, more money.
-And they weren't less happy. They were actually slightly more satisfied with their lives.
-Slightly, I know. But the sad successful woman? Not in the data.
-{{your line: what you're building right now}}
-So want the big job. Want the beautiful life too.
-Ambitious and happy. Turns out it's the same girl.
+They got more education. Better jobs. More money.
+And they weren't any less happy with their lives. Family, health, joy in living. If anything, slightly happier.
+Slightly. I know. But the lonely woman with the cat? Not in the data.
+{{your line}}
+So want the corner office. Want the long dinners too.
+The cat is optional.
 ```
 
-Source (for you, not for the reel): Judge & Kammeyer-Mueller, "On the value of aiming high", Journal of Applied Psychology, 2012 (Terman study data)
+Source: Judge & Kammeyer-Mueller, "On the value of aiming high", J Applied Psych 2012 (717 people from the Terman study; life-satisfaction effect very small)
