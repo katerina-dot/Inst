@@ -65,3 +65,22 @@ They build it with the person who keeps her word.
 Let AI do the work. Keep the call, the checking, and the trust.
 That's what AI can't replace. And that's what gets you paid.
 ```
+
+## 5. Skills AI can't replace, Part 1 (skills 6, 3, 7)
+
+```
+Skills AI can't replace. You're probably already failing the first one.
+I'm Katrine, I use AI in my work every day, and this is part one.
+Skill one. Deciding when there's no right answer.
+Ask AI, safe job or risky one? You get a perfect pros and cons list. And no answer.
+It's trained to agree with you. So let it list the options, then you decide.
+Skill two. Treat it like a colleague, not Google.
+Most people ask once and copy the first answer. That's the worst one you'll get.
+Push back. Too generic. Wrong audience. By round five, it's good.
+Skill three. Know what not to hand over.
+Your taste, your word, your judgment.
+Give those away, and you've automated yourself out of the room.
+Part two is the skill that catches AI lying to you.
+```
+
+Credit in the caption: ideas from IBM Technology, "7 AI Skills You Actually Need".
