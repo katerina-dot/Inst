@@ -47,3 +47,21 @@ So give it the who, the why, and what done looks like. Same AI, completely diffe
 The girls who ask better questions are going to quietly win this decade.
 ```
 
+
+## 4. Skills AI can't replace (main, v1)
+
+```
+Three skills AI can't replace. And school never taught you any of them.
+One. Making the call.
+Ask AI, safe job or risky one? You get a perfect pros and cons list. And no answer.
+It's built to agree with you. Someone has to choose and live with it.
+Two. Catching the lie.
+AI sounds just as sure when it's guessing.
+An expert at IBM found a made-up number in her own client report.
+Whoever checks is whoever gets trusted.
+Three. Being trusted.
+Nobody builds a relationship with a chatbot.
+They build it with the person who keeps her word.
+Let AI do the work. Keep the call, the checking, and the trust.
+That's what AI can't replace. And that's what gets you paid.
+```
