@@ -123,3 +123,42 @@ Ideas 4 and 5 work as a pair: post Grace Kelly first, and the Rose Ball a few da
 - 1861 Franco-Monegasque Treaty: Menton and Roquebrune ceded to France for 4 million francs (most of the territory). About 20% of land added since; Mareterra about +3%.
 - 1949: about 95% of Monaco's economy from gambling (Royal Historian). Wedding 18–19 April 1956, 30M+ viewers (History.com, dpa). Grace Kelly won Best Actress for The Country Girl (1955 ceremony).
 - Rose Ball: first held 1954; charity since 1964 with the Princess Grace Foundation (Visit Monaco); Salle des Etoiles, Sporting; black tie; about 1,000 guests; €1,800 per person in 2025 (Paris Match); 70th edition 21 March 2026, galaxy theme with Louboutin (Monte-Carlo SBM, Monaco Life). The 2027 price isn't published yet.
+
+## 6. Monaco's class system, district by district
+Cards:
+1. Monaco is smaller than Central Park, but it still has a class system, and it's measured in how close you live to the water
+2. Down by Larvotto beach a square metre now costs over €71,000, the most expensive address in the country
+3. But climb the hill to Moneghetti, right on the French border, and it drops to about €44,000, which is where a lot of Monegasques actually live
+4. So in the richest place I know, what people really pay for isn't the flat, it's the sea ⚠️
+
+Caption:
+Monaco is 2 km², but prices change street by street. Larvotto by the beach passed €71,000/m² in 2025 for the first time. Monte-Carlo, La Rousse, Fontvieille and La Condamine sit around €51,000–54,000, while Jardin Exotique and Moneghetti, high up near the border, are the "cheap" end at €44,000–45,000. Which one would you pick?
+#monaco #montecarlo #frenchriviera
+(The closing question is optional. Delete it if it feels forced.)
+
+Carousel version (one district per slide):
+- Larvotto: the beach. €71,167/m², the most expensive district, right next to the new Mareterra.
+- Monte-Carlo / Carré d'Or: the Casino, the boutiques. Up to around €80,000/m² in the golden square. Monte-Carlo and La Rousse together hold 43% of Monaco's population.
+- La Condamine: the port and the market. Middle tier, around €51–54k/m², the "normal life" district.
+- Fontvieille: built on land taken from the sea in the 1970s. About 4,300 people, quiet, with families and the heliport.
+- Monaco-Ville, "the Rock": the Palace and the old town. No official price is even published.
+- Moneghetti / Jardin Exotique: up the hill on the French border. The cheapest at €44–45k/m², and where many Monegasques live.
+
+## 7. Monaco vs Dubai
+Cards:
+1. Dubai has twice as many millionaires as Monaco has people
+2. About 81,000 millionaires there against roughly 39,000 residents here, but Monaco is still number one in the world for wealth per person
+3. Because Dubai sells you space, and a square metre here costs around twelve times a prime one there
+4. So Dubai is where people go to make money, and Monaco is where they come once they've made it ⚠️
+
+Caption:
+Both charge no personal income tax, but the deals are different. Dubai's 10-year Golden Visa starts at AED 2M in property. Monaco asks for a deposit of around €500,000 in a local bank and a home here, and you have to actually live here. Dubai has 81,200 millionaires (Henley 2025), while Monaco has fewer than 40,000 residents, yet more than 4 in 10 of them are millionaires. Personally, I'd still pick the one where I can take the train to Italy for lunch ⚠️.
+#monaco #dubai #frenchriviera
+
+## Facts for 6–7 (checked 12 Dec 2026)
+- District prices for 2025 (IMSEE via Monaco Tribune, Savills): Larvotto €71,167; Monte-Carlo, La Rousse, Fontvieille and La Condamine about €51–54k; Jardin Exotique €45,168; Moneghetti €43,797; average €57,569. Carré d'Or up to €80k is an agency figure. Monaco-Ville has no IMSEE price.
+- Monte-Carlo plus La Rousse = 43% of residents (Monaco Life). Fontvieille about 4,300 residents (IMSEE 2023). Many Monegasques live in Moneghetti (agency source).
+- Monaco 2.08 km², Central Park 3.41 km².
+- Dubai: 81,200 millionaires, 20 billionaires (Henley World's Wealthiest Cities 2025). Monaco is #1 for wealth per capita (same report). Monaco has 40%+ millionaire residents (Henley 2025).
+- ⚠️ "About 12×" relies on commercial blogs: Dubai prime about €4,800/m² (Polarius) against Monaco €57,569. Sources disagree on the Dubai figure, so you could say "more than ten times" to be safe.
+- Residency terms (€500k deposit, AED 2M Golden Visa) come from a broker blog (Polarius). They're fine for a caption; check them before stating them as fact on camera.
