@@ -30,6 +30,11 @@ description: Write 30–40 second voiceover scripts for katrinepole (French Rivi
 4. **Escalation:** a second number or an image that's bigger than the first.
 5. **Payoff = her view**, which makes the hook hit differently. Ideally it loops back to the first line so people rewatch.
 
+## Use with these skills
+- **storytelling**: lens (pick an angle nobody else takes), write the first and last line first, the context/conflict "dance" with BUT/THEREFORE, a jagged rhythm (mix long flowing sentences with one short punch, but never a string of short ones), talking to one friend.
+- **viral-hooks**: run the four hook killers (Delay, Confusion, Irrelevance, Disinterest). Topic within 2 s, an A-vs-B contrast, 2–3 lines allowed.
+- **anti-ai-writing**: the final pass for AI phrasing.
+
 ## Check every sentence before handing over
 - Would someone keep listening after this sentence? If not, cut it or make it concrete (number, name, image).
 - Is it joined to the previous one by but/so/because, not "and then"?
