@@ -95,3 +95,13 @@ The second is treating it like a colleague, not Google, because the first answer
 And the third is knowing what not to hand over, your taste, your word, your judgment. Give those away and you haven't automated your job, you've automated yourself out of the room.
 In part two, how AI faked a number in her client report.
 ```
+
+## 7. Skills AI can't replace, Part 1 (v3, no IBM, conversational)
+
+```
+There are skills AI can't replace, and the first one is something almost everyone gets wrong, me included.
+There are 7 of them, so this is part one.
+Number one is making the call. Ask ChatGPT whether to take the safe job or the risky one, and it turns into that friend who says both dresses look amazing on you. Sweet, but useless when it's your life. So I let it lay everything out, then close the laptop and decide myself.
+Number two is arguing with it. Ask for an Instagram caption and the first one is pure beige, basically what everyone else got. Say no, that's boring, try again, and by round 3 it's actually you.
+And number three is knowing what to keep. Your taste, your word, your judgment, that's what people come back to you for. Hand that over too, and you haven't automated your job, you've automated yourself out of the room.
+```
