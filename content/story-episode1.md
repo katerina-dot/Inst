@@ -28,3 +28,11 @@ On-screen text: full subtitles plus a small "EP. 1" tag in the corner from the f
 - "…which makes me the only one around here with nothing to lose. Episode one."  ← main
 - "…and the girl from the village is just getting started. Episode one."
 - "…so either this place makes me big, or I make it a little less small. Episode one."
+
+## v2: Katrine's text plus character beats (voiced as C1–C3)
+New: the line "I'm an engineer, and French paperwork still beats me" ⚠️. It's vulnerable and funny, and it calls back to the engineering line.
+Fillers spoken in the take: "So," "like, SO sure", "um", "honestly", "I mean".
+
+So, at seventeen, I ran away from a tiny village, because I was, like, so sure a small place would keep me small. So I moved to the biggest city I could, spent four years becoming an engineer, and at twenty-one I married a French guy. So we fell in love in English, um, a language neither of us was even born with. Then I followed him to France, and honestly? Life has a sense of humour, because the girl who ran from small places now lives next to the second smallest country on earth. Monaco. I'm an engineer, and French paperwork still beats me. So I'm building my own thing online, from zero, surrounded by people who already have everything, which, I mean, makes me the only one around here with nothing to lose. Episode one.
+
+Voice: Jessica on v3 (stability 0) with tags, then STS to the Katrine clone. Pauses are now varied (prep2.py): 0.22–0.55 s after a full stop, 0.05–0.32 s after a comma, 0.12 s inside a phrase, and up to 0.75 s before "Monaco". Speed is atempo 1.14.
