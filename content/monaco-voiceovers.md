@@ -1,4 +1,5 @@
 # Monaco voiceovers v2, 30–40 sec
+> Status: on hold (Katrine: "слабо, доработаем потом").
 Run through: storytelling (lens, last line first, but/therefore, rhythm, one friend), viral-hooks (4 killers), anti-ai-writing.
 Facts and sources: content/monaco-broll-facts.md. ⚠️ = confirm it's true for you.
 
