@@ -20,7 +20,7 @@ In 1949, ninety-five percent of Monaco's money came from one building, the casin
 
 ## 5. The Rose Ball
 Lens: the most glamorous night is really a fundraiser, and it's Grace's.
-Every March, a thousand people pay eighteen hundred euros each to spend one night in the same room in Monaco, and the money isn't for the party. It goes to Grace Kelly's foundation, because she turned this ball into a charity back in 1964. That's why the most glamorous night in Monaco is also the most generous, black tie, floor-length gowns, and a different designer reinventing the room every year. For the seventieth, Christian Louboutin sent it into outer space. I've only seen it in photos ⚠️. But one March I'll be standing in that room, and you'll see it from the inside.
+Every March, a thousand people pay eighteen hundred euros each to spend one night in the same room in Monaco, and the money isn't for the party. It goes to Grace Kelly's foundation, because she turned this ball into a charity back in 1964. That's why the most glamorous night in Monaco is also the most generous, with a different designer reinventing the room every year. For the seventieth, Christian Louboutin sent it into outer space. I've only seen it in photos ⚠️. But one March I'll be standing in that room, and you'll see it from the inside.
 
 ## 6. Monaco's class system
 Lens: flip it, the locals live highest, not by the sea.
