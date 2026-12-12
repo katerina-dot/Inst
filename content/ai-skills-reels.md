@@ -84,3 +84,14 @@ Part two is the skill that catches AI lying to you.
 ```
 
 Credit in the caption: ideas from IBM Technology, "7 AI Skills You Actually Need".
+
+## 6. Skills AI can't replace, Part 1, flowing version (v2)
+
+```
+There are skills AI can't replace, and I think most of us are failing the first one without noticing.
+I use AI for my work every day, and an expert at IBM just broke down seven of these skills, so here's part one.
+The first is deciding when there's no right answer. Ask ChatGPT whether to take the safe job or the risky one, and you'll get lovely pros and cons but never an answer, because it's trained to agree with you. So let it lay out the options, and you make the call.
+The second is treating it like a colleague, not Google, because the first answer is usually the worst, and it only gets good once you push back.
+And the third is knowing what not to hand over, your taste, your word, your judgment. Give those away and you haven't automated your job, you've automated yourself out of the room.
+In part two, how AI faked a number in her client report.
+```
