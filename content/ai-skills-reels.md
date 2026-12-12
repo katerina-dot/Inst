@@ -105,3 +105,12 @@ Number one is making the call. Ask ChatGPT whether to take the safe job or the r
 Number two is arguing with it. Ask for an Instagram caption and the first one is pure beige, basically what everyone else got. Say no, that's boring, try again, and by round 3 it's actually you.
 And number three is knowing what to keep. Your taste, your word, your judgment, that's what people come back to you for. Hand that over too, and you haven't automated your job, you've automated yourself out of the room.
 ```
+
+## 8. Skills AI can't replace, Part 1 (v4, story structure per viral-reel-generator Deep Dive + but/therefore)
+
+```
+Everyone's scared AI will take their job, but the skills it can't replace are exactly the ones we're handing over to it first. This is part one.
+Ask ChatGPT if you should take the safe job or the risky one, and it won't actually answer. See, it learned from people rating its answers, and people love being agreed with, so it became the friend who says both dresses look amazing on you. Meaning the call itself stays yours.
+But it gets worse. Its first answer is the most likely one, basically the average of everyone, so if you copy it, you sound like everyone. Push back two or three times, and that's when it stops giving you average and starts giving you you.
+And this part is scary. If your taste, your word and your judgment start coming out of a chat window, people stop coming back to you, because nothing's left that only you have. You didn't automate your job. You automated yourself out of the room.
+```
